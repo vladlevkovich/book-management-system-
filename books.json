@@ -1,0 +1,109 @@
+{
+  "books": [
+    {
+      "title": "Harry Potter and the Philosopher's Stone",
+      "description": "The first book in the Harry Potter series",
+      "published_year": 1997,
+      "author_names": ["J.K. Rowling"],
+      "genres": ["Fantasy", "Fiction"]
+    },
+    {
+      "title": "Harry Potter and the Chamber of Secrets",
+      "description": "The second book in the Harry Potter series",
+      "published_year": 1998,
+      "author_names": ["J.K. Rowling"],
+      "genres": ["Fantasy", "Fiction"]
+    },
+    {
+      "title": "Harry Potter and the Prisoner of Azkaban",
+      "description": "The third book in the Harry Potter series",
+      "published_year": 1999,
+      "author_names": ["J.K. Rowling"],
+      "genres": ["Fantasy", "Fiction"]
+    },
+    {
+      "title": "Harry Potter and the Goblet of Fire",
+      "description": "The fourth book in the Harry Potter series",
+      "published_year": 2000,
+      "author_names": ["J.K. Rowling"],
+      "genres": ["Fantasy", "Fiction"]
+    },
+    {
+      "title": "Harry Potter and the Order of the Phoenix",
+      "description": "The fifth book in the Harry Potter series",
+      "published_year": 2003,
+      "author_names": ["J.K. Rowling"],
+      "genres": ["Fantasy", "Fiction"]
+    },
+    {
+      "title": "Harry Potter and the Half-Blood Prince",
+      "description": "The sixth book in the Harry Potter series",
+      "published_year": 2005,
+      "author_names": ["J.K. Rowling"],
+      "genres": ["Fantasy", "Fiction"]
+    },
+    {
+      "title": "Harry Potter and the Deathly Hallows",
+      "description": "The seventh and final book in the Harry Potter series",
+      "published_year": 2007,
+      "author_names": ["J.K. Rowling"],
+      "genres": ["Fantasy", "Fiction"]
+    },
+    {
+      "title": "The Lord of the Rings: The Fellowship of the Ring",
+      "description": "First volume of The Lord of the Rings",
+      "published_year": 1954,
+      "author_names": ["J.R.R. Tolkien"],
+      "genres": ["Fantasy", "Fiction"]
+    },
+    {
+      "title": "The Lord of the Rings: The Two Towers",
+      "description": "Second volume of The Lord of the Rings",
+      "published_year": 1954,
+      "author_names": ["J.R.R. Tolkien"],
+      "genres": ["Fantasy", "Fiction"]
+    },
+    {
+      "title": "The Lord of the Rings: The Return of the King",
+      "description": "Third volume of The Lord of the Rings",
+      "published_year": 1955,
+      "author_names": ["J.R.R. Tolkien"],
+      "genres": ["Fantasy", "Fiction"]
+    },
+    {
+      "title": "A Game of Thrones",
+      "description": "First book in A Song of Ice and Fire series",
+      "published_year": 1996,
+      "author_names": ["George R.R. Martin"],
+      "genres": ["Fantasy", "Fiction"]
+    },
+    {
+      "title": "A Clash of Kings",
+      "description": "Second book in A Song of Ice and Fire series",
+      "published_year": 1998,
+      "author_names": ["George R.R. Martin"],
+      "genres": ["Fantasy", "Fiction"]
+    },
+    {
+      "title": "A Storm of Swords",
+      "description": "Third book in A Song of Ice and Fire series",
+      "published_year": 2000,
+      "author_names": ["George R.R. Martin"],
+      "genres": ["Fantasy", "Fiction"]
+    },
+    {
+      "title": "A Feast for Crows",
+      "description": "Fourth book in A Song of Ice and Fire series",
+      "published_year": 2005,
+      "author_names": ["George R.R. Martin"],
+      "genres": ["Fantasy", "Fiction"]
+    },
+    {
+      "title": "A Dance with Dragons",
+      "description": "Fifth book in A Song of Ice and Fire series",
+      "published_year": 2011,
+      "author_names": ["George R.R. Martin"],
+      "genres": ["Fantasy", "Fiction"]
+    }
+  ]
+}
